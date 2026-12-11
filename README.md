@@ -14,3 +14,5 @@ Programar me fascina, siempre estaré buscando algo en lo que trabajar, pienso e
 > Actualmente Desarrollando [Dungeonastic](https://github.com/justDemian/Dungeonastic)
 
 Isometrico?
+
+Vuelta al trabajo tras movimiento de oficina !!!
