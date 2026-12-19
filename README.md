@@ -16,3 +16,5 @@ Programar me fascina, siempre estaré buscando algo en lo que trabajar, pienso e
 Isometrico?
 
 Vuelta al trabajo tras movimiento de oficina !!!
+
+lesgou >.<
